@@ -1,4 +1,6 @@
 @use "variables" as *;
+@use "fonts" as *;
+@use "colors" as *;
 
 *,
 *::before,
@@ -35,7 +37,7 @@ body {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: $color-stone-900;
+  background: $grayscale-900;
 }
 ::-webkit-scrollbar-thumb {
   background: $color-primary;
