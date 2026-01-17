@@ -1,0 +1,17 @@
+@use "colors" as *;
+
+// Fonts
+$font-display: 'Space Grotesk', sans-serif;
+$font-body: 'Noto Sans', sans-serif;
+$font-mono: 'Space Grotesk', monospace;
+
+// Breakpoints
+$bp-sm: 640px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1280px;
+$bp-2xl: 1536px;
+
+// Z-Indices
+$z-nav: 50;
+$z-overlay: 40;
