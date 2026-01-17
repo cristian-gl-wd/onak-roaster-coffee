@@ -1,0 +1,57 @@
+---
+import "./index.scss";
+import "./index.ts";
+
+// Layout
+import Header from "./layout/header/header.astro";
+import Aside from "./layout/aside/aside.astro";
+import Footer from "./layout/footer/footer.astro";
+
+// Sections
+import Hero from "./components/hero/hero.astro";
+import Philosophy from "./components/philosophy/philosophy.astro";
+import CurrentRoasts from "./components/current-roasts/current-roasts.astro";
+import QualityControl from "./components/quality-control/quality-control.astro";
+---
+
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="AONAK Technical Roasting Narrative" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Pre-download fonts -->
+    <link
+      rel="preload"
+      href="/fonts/NotoSans-VariableFont_wdth,wght.ttf"
+      as="font"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/SpaceGrotesk-VariableFont_wght.ttf"
+      as="font"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/SpaceMono-Regular.ttf"
+      as="font"
+      crossorigin
+    />
+
+    <title>ONAK</title>
+  </head>
+  <body>
+    <Aside />
+    <Header />
+    <Hero />
+    <Philosophy />
+    <CurrentRoasts />
+    <QualityControl />
+    <Footer />
+  </body>
+</html>
